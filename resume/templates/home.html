@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<section class="hero" style="display:flex;justify-content:space-between;align-items:center;padding:60px;">
+    
+    <div class="hero-text">
+        <h1>Hello, I'm <span style="color:#38bdf8;">{{ data.name }}</span></h1>
+        
+        <p>Hello <span>Uma Bharti</span> I have strong skills in Django, Python,
+             JavaScript, HTML,<br> and CSS, and I am passionate about building modern,
+              <br>scalable, and user-friendly web applications. I continuously work
+               on<br> real-world projects to enhance my practical experience, improve 
+               problem-solving<br> skills, and develop clean, efficient code.</p>
+        
+        <h2 style="color:#cd33f3;" >{{ data.role }}</h2>
+        <br><a href="{% url 'contact' %}" class="btn btn-primary">Hire Me</a>
+    </div>
+
+    <div>
+        <img src="{{ data.image }}" width="250" style="border-radius:20px;">
+
+        <div style="margin-top:10px;">
+            <a href="https://github.com/uma9130webdev" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/uma-bharti-46a0b1264" target="_blank">LinkedIn</a>
+            <a href="mailto:umabharti9130@gmail.com">Email</a>
+        </div>
+    </div>
+
+</section>
+{% endblock content %}

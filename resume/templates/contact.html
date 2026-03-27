@@ -1,0 +1,93 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<section class="section">
+   
+    <h2 class="contact-title">Contact Me</h2>
+
+    <p class="contact-desc">
+        Feel free to reach out for collaborations, project discussions, or any opportunities. 
+        I’m always open to connecting and building something amazing together.
+    </p>
+
+    <div class="contact-info">
+        <p>📧 Email: <a href="mailto:umabharti9130@gmail.com">umabharti9130@gmail.com</a></p>
+        <p>💻 GitHub: <a href="https://github.com/uma9130webdev" target="_blank">github.com/uma9130webdev</a></p>
+        <p>🔗 LinkedIn: <a href="https://linkedin.com/in/uma-bharti-46a0b1264" target="_blank">linkedin.com/in/uma-bharti-46a0b1264</a></p>
+    </div>
+
+    <form method="POST" class="contact-form">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Send Message</button>
+    </form>
+
+</section>
+
+
+<style>
+
+.contact-title {
+    margin: 20px 0;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.contact-desc {
+    color: #94a3b8;
+    margin-bottom: 20px;
+    max-width: 700px;
+    text-align: left;
+}
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+
+.contact-form {
+    margin: 0 auto;
+    max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #1e293b;
+    color: white;
+}
+
+.contact-form button {
+    display: block;
+    margin: 0 auto;
+    background: #38bdf8;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #0ea5e9;
+}
+
+</style>
+
+{% endblock %}
