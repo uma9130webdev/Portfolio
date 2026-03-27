@@ -5,7 +5,7 @@ def home(request):
     data = {
         'name':'Uma Bharti',
         'role':'Web Developer',
-        'image':'/static/images/uma.jpeg',
+        'image':'/static/images/Screenshot from 2026-03-27 23-48-23.png',
            
     }
     return render(request, 'home.html', {'data': data})
